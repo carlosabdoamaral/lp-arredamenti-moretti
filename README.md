@@ -1,5 +1,7 @@
 # Arredamenti Mario Moretti & Figli: landing page
 
+**No ar:** https://carlosabdoamaral.github.io/lp-arredamenti-moretti/
+
 Landing page demonstrativa para a Arredamenti Mario Moretti & Figli S.r.l. (Paese, Treviso), produtora de arredamentos sob medida desde 1938. Está em desenvolvimento.
 
 - **Stack:** HTML, CSS e JavaScript puros, sem build. A pasta `site/` é publicada como está.
