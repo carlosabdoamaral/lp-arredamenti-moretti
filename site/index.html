@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/page.css">
   <link rel="stylesheet" href="assets/css/motion.css">
   <script>document.documentElement.className = document.documentElement.className.replace("nojs", "js");</script>
   <script type="module" src="assets/js/main.js"></script>
@@ -157,8 +158,300 @@
       <a class="hero__scroll label" href="#storia"><i aria-hidden="true"></i>Scorri</a>
     </section>
 
-    <!-- Marco C: seções seguintes -->
-    <section id="storia" style="min-height:60vh;background:var(--paper)"></section>
+    <!-- ============ NUMERI ============ -->
+    <section class="facts" aria-label="La Moretti in numeri">
+      <div class="wrap facts__grid">
+        <div class="fact" data-reveal><span class="fact__num"><span data-count="1938" data-plain>1938</span></span><span class="fact__txt">Fondazione, a Treviso, come laboratorio artigianale</span></div>
+        <div class="fact" data-reveal><span class="fact__num"><span data-count="7500">7.500</span> m²</span><span class="fact__txt">Tra uffici e laboratori a Paese (TV)</span></div>
+        <div class="fact" data-reveal><span class="fact__num"><span data-count="4">4</span></span><span class="fact__txt">Reparti interni: legno, metalli, verniciatura, unità refrigerate</span></div>
+        <div class="fact" data-reveal><span class="fact__num fact__num--word">Chiavi<br>in mano</span><span class="fact__txt">Dalla progettazione alla consegna, un solo interlocutore</span></div>
+      </div>
+    </section>
+
+    <!-- ============ STORIA ============ -->
+    <section class="storia" id="storia" aria-labelledby="storia-title">
+      <div class="wrap storia__grid">
+        <header class="section-head storia__head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>01</b> La nostra storia</p>
+          <h2 id="storia-title">Da laboratorio artigianale <span class="serif">a realtà produttiva</span></h2>
+        </header>
+        <div class="storia__text" data-reveal>
+          <p class="storia__lead">Arredamenti Mario Moretti &amp; Figli nasce a Treviso nel 1938 come laboratorio artigianale. In più di mezzo secolo è diventata una realtà produttiva specializzata in arredamenti su misura.</p>
+          <p>Arredamenti classici e moderni, realizzati esclusivamente e completamente al nostro interno, per alberghi, bar, ristoranti, pizzerie, gelaterie, pasticcerie, discoteche, negozi e interni di abitazioni.</p>
+          <p>Una tradizione tramandata e arricchita nel tempo, anche con l'aiuto della tecnologia e delle attrezzature più nuove.</p>
+          <img class="storia__timbro" src="assets/img/timbro.png" width="206" height="89" alt="Timbro storico Arredamenti Mario Moretti &amp; Figli, Paese (Treviso)" loading="lazy">
+        </div>
+        <ul class="archive" aria-label="Dall'archivio Moretti">
+          <li class="archive__item" data-reveal><figure class="print"><img src="assets/img/storico-bar-1-640.webp" srcset="assets/img/storico-bar-1-640.webp 640w" sizes="(max-width: 767px) 70vw, 25vw" width="640" height="491" alt="Banco bar con frontale decorato, archivio Moretti" loading="lazy" decoding="async"><figcaption><span class="serif">Archivio</span><span class="label">Repertorio storico</span></figcaption></figure></li>
+          <li class="archive__item" data-reveal><figure class="print"><img src="assets/img/storico-bar-2-640.webp" srcset="assets/img/storico-bar-2-640.webp 640w" sizes="(max-width: 767px) 70vw, 25vw" width="640" height="491" alt="Banco bar con frontali curvi, archivio Moretti" loading="lazy" decoding="async"><figcaption><span class="serif">Archivio</span><span class="label">Repertorio storico</span></figcaption></figure></li>
+          <li class="archive__item" data-reveal><figure class="print"><img src="assets/img/storico-bar-3-640.webp" srcset="assets/img/storico-bar-3-640.webp 640w" sizes="(max-width: 767px) 70vw, 25vw" width="640" height="491" alt="Banco bar e vetrine di un locale, archivio Moretti" loading="lazy" decoding="async"><figcaption><span class="serif">Archivio</span><span class="label">Repertorio storico</span></figcaption></figure></li>
+          <li class="archive__item" data-reveal><figure class="print"><img src="assets/img/storico-nascimben-640.webp" srcset="assets/img/storico-nascimben-640.webp 640w" sizes="(max-width: 767px) 70vw, 25vw" width="640" height="491" alt="Banco del Café Nascimben, archivio Moretti" loading="lazy" decoding="async"><figcaption><span class="serif">Archivio</span><span class="label">Repertorio storico</span></figcaption></figure></li>
+        </ul>
+        <blockquote class="storia__quote" data-reveal>
+          <p class="serif">“Ogni nostra realizzazione porta con sé una storia.”</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ SETTORI ============ -->
+    <section class="settori" id="settori" aria-labelledby="settori-title">
+      <div class="wrap">
+        <header class="section-head settori__head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>02</b> Realizzazioni</p>
+          <h2 id="settori-title">Ogni ambiente <span class="serif">ha le sue esigenze</span></h2>
+          <p class="settori__intro">Scegliete un tipo di locale per sfogliare le realizzazioni.</p>
+        </header>
+        <ul class="sectors">
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/hotels-1-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1536, &quot;alt&quot;: &quot;Sala con pareti rosse, finestre gotiche e poltrone in pelle&quot;}, {&quot;src&quot;: &quot;assets/img/hotels-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1066, &quot;alt&quot;: &quot;Banco con vetrina refrigerata e boiserie decorata&quot;}, {&quot;src&quot;: &quot;assets/img/hotels-3-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1536, &quot;alt&quot;: &quot;Tavolino con lampada in ottone davanti a una parete rossa&quot;}, {&quot;src&quot;: &quot;assets/img/hotels-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1066, &quot;alt&quot;: &quot;Lounge con soffitto dipinto, lampadari e sgabelli al banco&quot;}]" data-title="Hotel" data-credit="" data-preview="assets/img/hotels-1-640.webp">
+              <span class="sector__num label">01</span>
+              <span class="sector__name">Hotel</span>
+              <span class="sector__credit label"></span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/hotels-1-1024.webp" srcset="assets/img/hotels-1-640.webp 640w, assets/img/hotels-1-1024.webp 1024w" sizes="(max-width: 767px) 80vw, 1px" width="1024" height="1536" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/ristoranti-1-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Tavoli alti in legno scuro con sgabelli&quot;}, {&quot;src&quot;: &quot;assets/img/ristoranti-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Sala con bancone e scaffali per il vino&quot;}, {&quot;src&quot;: &quot;assets/img/ristoranti-3-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Banco bar con piano in legno e luce blu alla base&quot;}, {&quot;src&quot;: &quot;assets/img/ristoranti-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Sala con tavoli alti e parete attrezzata per il vino&quot;}]" data-title="Ristoranti" data-credit="MilaneseArchitectsOffice" data-preview="assets/img/ristoranti-1-640.webp">
+              <span class="sector__num label">02</span>
+              <span class="sector__name">Ristoranti</span>
+              <span class="sector__credit label">Design MilaneseArchitectsOffice</span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/ristoranti-1-1600.webp" srcset="assets/img/ristoranti-1-640.webp 640w, assets/img/ristoranti-1-1024.webp 1024w, assets/img/ristoranti-1-1600.webp 1600w" sizes="(max-width: 767px) 80vw, 1px" width="1600" height="1600" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/bistrot-1-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1536, &quot;alt&quot;: &quot;Sala lunga con panca imbottita e pareti in legno di recupero&quot;}, {&quot;src&quot;: &quot;assets/img/bistrot-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1067, &quot;alt&quot;: &quot;Angolo con scaffale bianco, tavolino e sedia nera&quot;}, {&quot;src&quot;: &quot;assets/img/bistrot-3-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1538, &quot;alt&quot;: &quot;Parete a piastrelle con mensole e bidone del latte&quot;}, {&quot;src&quot;: &quot;assets/img/bistrot-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1219, &quot;alt&quot;: &quot;Banco con vetrine e scaffali a vista, sgabelli in metallo&quot;}]" data-title="Bistrot" data-credit="" data-preview="assets/img/bistrot-1-640.webp">
+              <span class="sector__num label">03</span>
+              <span class="sector__name">Bistrot</span>
+              <span class="sector__credit label"></span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/bistrot-1-1024.webp" srcset="assets/img/bistrot-1-640.webp 640w, assets/img/bistrot-1-1024.webp 1024w" sizes="(max-width: 767px) 80vw, 1px" width="1024" height="1536" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/gelaterie-1-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1065, &quot;alt&quot;: &quot;Mensola in legno chiaro su parete in mattoni bianchi&quot;}, {&quot;src&quot;: &quot;assets/img/gelaterie-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Banco gelati con rivestimento in legno&quot;}, {&quot;src&quot;: &quot;assets/img/gelaterie-3-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Dettaglio della vetrina refrigerata con il marchio Moretti&quot;}, {&quot;src&quot;: &quot;assets/img/gelaterie-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 646, &quot;alt&quot;: &quot;Locale chiaro con divanetti, lampadario e banco vetrina&quot;}]" data-title="Gelaterie" data-credit="" data-preview="assets/img/gelaterie-1-640.webp">
+              <span class="sector__num label">04</span>
+              <span class="sector__name">Gelaterie</span>
+              <span class="sector__credit label"></span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/gelaterie-1-1600.webp" srcset="assets/img/gelaterie-1-640.webp 640w, assets/img/gelaterie-1-1024.webp 1024w, assets/img/gelaterie-1-1600.webp 1600w" sizes="(max-width: 767px) 80vw, 1px" width="1600" height="1065" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/alternativi-1-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Negozio con scaffali bianchi per bottiglie e prodotti&quot;}, {&quot;src&quot;: &quot;assets/img/alternativi-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1065, &quot;alt&quot;: &quot;Enoteca con scaffali in legno e lampada a sospensione&quot;}, {&quot;src&quot;: &quot;assets/img/alternativi-3-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Banco espositivo in vetro con lampada in legno&quot;}, {&quot;src&quot;: &quot;assets/img/alternativi-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1600, &quot;alt&quot;: &quot;Lavabo in pietra davanti a una parete di bottiglie&quot;}]" data-title="Locali alternativi" data-credit="" data-preview="assets/img/alternativi-1-640.webp">
+              <span class="sector__num label">05</span>
+              <span class="sector__name">Locali alternativi</span>
+              <span class="sector__credit label"></span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/alternativi-1-1600.webp" srcset="assets/img/alternativi-1-640.webp 640w, assets/img/alternativi-1-1024.webp 1024w, assets/img/alternativi-1-1600.webp 1600w" sizes="(max-width: 767px) 80vw, 1px" width="1600" height="1600" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/newyork-1-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1067, &quot;alt&quot;: &quot;Sala ristorante con banco lungo e lampade a sospensione&quot;}, {&quot;src&quot;: &quot;assets/img/newyork-2-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1556, &quot;alt&quot;: &quot;Nicchie illuminate e tavolo in marmo vicino alla vetrina&quot;}, {&quot;src&quot;: &quot;assets/img/newyork-3-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1547, &quot;alt&quot;: &quot;Tavoli apparecchiati con tovagliette arancio&quot;}, {&quot;src&quot;: &quot;assets/img/newyork-4-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1059, &quot;alt&quot;: &quot;Lounge con sedute arancio, gialle e blu&quot;}]" data-title="New York" data-credit="UbisThree" data-preview="assets/img/newyork-1-640.webp">
+              <span class="sector__num label">06</span>
+              <span class="sector__name">New York</span>
+              <span class="sector__credit label">Design UbisThree</span>
+              <span class="sector__count label">4 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/newyork-1-1600.webp" srcset="assets/img/newyork-1-640.webp 640w, assets/img/newyork-1-1024.webp 1024w, assets/img/newyork-1-1600.webp 1600w" sizes="(max-width: 767px) 80vw, 1px" width="1600" height="1067" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+          <li class="sector" data-reveal>
+            <button class="sector__btn" type="button" data-gallery="[{&quot;src&quot;: &quot;assets/img/parigi-1-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1365, &quot;alt&quot;: &quot;Banco in legno scolpito con sgabelli alti&quot;}, {&quot;src&quot;: &quot;assets/img/parigi-2-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 900, &quot;alt&quot;: &quot;Facciata in legno con l'insegna Café Martini&quot;}, {&quot;src&quot;: &quot;assets/img/parigi-3-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1200, &quot;alt&quot;: &quot;Insegna e vetrine in legno del Café Martini&quot;}, {&quot;src&quot;: &quot;assets/img/parigi-4-1024.webp&quot;, &quot;w&quot;: 1024, &quot;h&quot;: 1365, &quot;alt&quot;: &quot;Banco in legno davanti a una parete in pietra&quot;}, {&quot;src&quot;: &quot;assets/img/parigi-5-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1200, &quot;alt&quot;: &quot;Banco con mensola e scaffali per le bottiglie&quot;}, {&quot;src&quot;: &quot;assets/img/parigi-6-1600.webp&quot;, &quot;w&quot;: 1600, &quot;h&quot;: 1200, &quot;alt&quot;: &quot;Tavoli in marmo con sedie gialle e calici&quot;}]" data-title="Parigi · Café Martini" data-credit="" data-preview="assets/img/parigi-1-640.webp">
+              <span class="sector__num label">07</span>
+              <span class="sector__name">Parigi · Café Martini</span>
+              <span class="sector__credit label"></span>
+              <span class="sector__count label">6 foto <span aria-hidden="true">+</span></span>
+              <span class="sector__thumb"><img src="assets/img/parigi-1-1024.webp" srcset="assets/img/parigi-1-640.webp 640w, assets/img/parigi-1-1024.webp 1024w" sizes="(max-width: 767px) 80vw, 1px" width="1024" height="1365" alt="" loading="lazy" decoding="async"></span>
+            </button>
+          </li>
+        </ul>
+        <p class="settori__also" data-reveal>Realizziamo anche pizzerie, pasticcerie, discoteche, negozi e interni di abitazioni.</p>
+        <div class="settori__cta" data-reveal><a class="btn" href="#preventivo">Parliamo del vostro locale <svg class="arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+      </div>
+      <div class="sector-preview" aria-hidden="true"><img alt="" width="640" height="640"></div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="processo" id="processo" aria-labelledby="processo-title">
+      <div class="wrap">
+        <header class="section-head processo__head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>03</b> Come lavoriamo</p>
+          <h2 id="processo-title">Come nel disegno, <span class="serif">anche nella realtà</span></h2>
+        </header>
+        <figure class="compare" data-reveal>
+          <div class="compare__stage" style="--pos: 50%">
+            <img class="compare__after" src="assets/img/realizzazione-1024.webp" srcset="assets/img/realizzazione-640.webp 640w, assets/img/realizzazione-1024.webp 1024w" sizes="(max-width: 1023px) 100vw, 60vw" width="1024" height="683" alt="Il mobile realizzato: piano bianco, frontali in legno e cassone per le bottiglie" loading="lazy" decoding="async">
+            <img class="compare__before" src="assets/img/progettazione-1024.webp" srcset="assets/img/progettazione-640.webp 640w, assets/img/progettazione-1024.webp 1024w" sizes="(max-width: 1023px) 100vw, 60vw" width="1024" height="683" alt="Lo stesso ambiente disegnato a matita in fase di progetto" loading="lazy" decoding="async">
+            <span class="compare__tag compare__tag--before label">Progetto</span>
+            <span class="compare__tag compare__tag--after label">Realizzazione</span>
+            <span class="compare__handle" aria-hidden="true"><i></i></span>
+            <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Confronta disegno e realizzazione">
+          </div>
+          <figcaption class="label">Trascinate per passare dal disegno al mobile finito</figcaption>
+        </figure>
+        <ol class="steps">
+          <li class="step" data-reveal><span class="step__num">01</span><h3>Consulenza e progettazione</h3><p>Architetti interni e consulenti esterni qualificati vi seguono dall'ideazione dell'arredo alla progettazione esecutiva.</p></li>
+          <li class="step" data-reveal><span class="step__num">02</span><h3>Produzione artigianale</h3><p>Realizziamo tutto nei nostri laboratori: scegliamo i materiali più adatti all'impiego e controlliamo la qualità in ogni fase.</p></li>
+          <li class="step" data-reveal><span class="step__num">03</span><h3>Allestimento e consegna chiavi in mano</h3><p>Seguiamo il lavoro fino al trasporto e alla consegna chiavi in mano del vostro ambiente.</p></li>
+          <li class="step" data-reveal><span class="step__num">04</span><h3>Complementi d'arredo</h3><p>Forniamo anche lampade, tende e tessuti per i divani, per completare l'ambiente in ogni dettaglio.</p></li>
+        </ol>
+        <div class="processo__media">
+          <figure data-reveal><img src="assets/img/allestimento-1024.webp" srcset="assets/img/allestimento-640.webp 640w, assets/img/allestimento-1024.webp 1024w" sizes="(max-width: 767px) 100vw, 55vw" width="1024" height="683" alt="Lounge con sedute colorate e pareti scure allestita da Moretti" loading="lazy" decoding="async"><figcaption class="label">Allestimento · Vestiamo il vostro ambiente</figcaption></figure>
+          <figure data-reveal><img src="assets/img/complementi-1024.webp" srcset="assets/img/complementi-640.webp 640w, assets/img/complementi-1024.webp 1024w" sizes="(max-width: 767px) 100vw, 35vw" width="1024" height="768" alt="Lampade a sospensione in tessuto, complementi d'arredo" loading="lazy" decoding="async"><figcaption class="label">Complementi · Unicità e design</figcaption></figure>
+        </div>
+        <div class="processo__cta" data-reveal><a class="btn" href="#preventivo">Richiedi un preventivo <svg class="arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+      </div>
+    </section>
+
+    <!-- ============ REPARTI ============ -->
+    <section class="reparti" id="reparti" aria-labelledby="reparti-title">
+      <div class="wrap reparti__grid">
+        <header class="section-head reparti__head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>04</b> I laboratori</p>
+          <h2 id="reparti-title">Tutto sotto <span class="serif">lo stesso tetto</span></h2>
+          <p class="reparti__intro">7.500 metri quadrati tra uffici e laboratori. Personale di grande esperienza artigianale, tecnologia e attrezzature nuove: ogni arredo è progettato secondo le esigenze del cliente e le caratteristiche dell'ambiente in cui verrà inserito.</p>
+        </header>
+        <figure class="reparti__photo" data-reveal><img src="assets/img/video-pastamadre-1024.webp" srcset="assets/img/video-pastamadre-640.webp 640w, assets/img/video-pastamadre-1024.webp 1024w" sizes="(max-width: 1023px) 100vw, 50vw" width="1024" height="458" alt="Un artigiano al lavoro su listelli di legno in laboratorio" loading="lazy" decoding="async"><figcaption class="label">In laboratorio · dal video Pastamadre</figcaption></figure>
+        <ul class="reparti__list">
+          <li data-reveal><span class="label">Reparto</span><h3>Legno</h3><p>La lavorazione del legno, da cui tutto è cominciato nel 1938.</p></li>
+          <li data-reveal><span class="label">Reparto</span><h3>Metalli</h3><p>Un reparto interno per la lavorazione dei metalli.</p></li>
+          <li data-reveal><span class="label">Reparto</span><h3>Verniciatura</h3><p>Uno speciale reparto dedicato alla verniciatura.</p></li>
+          <li data-reveal><span class="label">Reparto</span><h3>Unità refrigerate</h3><p>Un reparto per la produzione di unità refrigerate.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ STORIE ============ -->
+    <section class="storie" id="storie" aria-labelledby="storie-title">
+      <div class="wrap">
+        <header class="section-head storie__head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>05</b> Storie</p>
+          <h2 id="storie-title">Ogni cliente <span class="serif">ci racconta una storia</span></h2>
+          <p class="storie__intro">Le storie raccontate dalla voce dei nostri clienti, insieme ai momenti di lavorazione.</p>
+        </header>
+        <div class="videos">
+          <article class="video" data-reveal>
+            <button class="video__facade" type="button" data-vimeo="192140600" aria-label="Guarda il video: Pizzeria Pastamadre, 2 minuti">
+              <img src="assets/img/video-pastamadre-1024.webp" srcset="assets/img/video-pastamadre-640.webp 640w, assets/img/video-pastamadre-1024.webp 1024w" sizes="(max-width: 767px) 100vw, 50vw" width="1024" height="458" alt="" loading="lazy" decoding="async">
+              <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="video__time label">2:00</span>
+            </button>
+            <h3>Pizzeria Pastamadre</h3>
+            <p>Ideazione, progettazione e realizzazione del mobilio interno.</p>
+          </article>
+          <article class="video" data-reveal>
+            <button class="video__facade" type="button" data-vimeo="231356408" aria-label="Guarda il video: Pasticceria Vendramin, 2 minuti e 15 secondi">
+              <img src="assets/img/video-vendramin-1024.webp" srcset="assets/img/video-vendramin-640.webp 640w, assets/img/video-vendramin-1024.webp 1024w" sizes="(max-width: 767px) 100vw, 50vw" width="1024" height="458" alt="" loading="lazy" decoding="async">
+              <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+              <span class="video__time label">2:15</span>
+            </button>
+            <h3>Pasticceria Vendramin</h3>
+            <p>Ideazione, progettazione e realizzazione del mobilio interno.</p>
+          </article>
+        </div>
+        <p class="video__note">I video si caricano da Vimeo solo quando premete play.</p>
+        <div class="designers" data-reveal>
+          <p class="label">Progetti firmati con</p>
+          <ul><li>Roberto Del Do</li><li>UbisThree</li><li>VivianiArchitettureStudio</li><li>MilaneseArchitectsOffice</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <header class="section-head" data-reveal>
+          <div class="ruler" aria-hidden="true"></div>
+          <p class="label"><b>06</b> Domande frequenti</p>
+          <h2 id="faq-title">Prima <span class="serif">di cominciare</span></h2>
+        </header>
+        <div class="faq__list">
+          <details data-reveal><summary>Seguite anche l'allestimento e la consegna?</summary><p>Sì. Il servizio parte dalla scelta delle soluzioni compositive e arriva fino al trasporto e alla consegna chiavi in mano. Su richiesta forniamo anche i complementi d'arredo: lampade, tende, tessuti.</p></details>
+          <details data-reveal><summary>Lavorate con il mio architetto?</summary><p>Sì. Architetti interni e consulenti esterni qualificati seguono il cliente dall'ideazione alla progettazione esecutiva, e molte delle nostre realizzazioni portano la firma di studi di progettazione esterni.</p></details>
+          <details data-reveal><summary>Realizzate anche le parti refrigerate?</summary><p>Nei nostri laboratori c'è un reparto dedicato alla produzione di unità refrigerate, accanto a quelli per il legno, i metalli e la verniciatura.</p></details>
+          <details data-reveal><summary>Che tipo di locali arredate?</summary><p>Alberghi, bar, ristoranti, pizzerie, gelaterie, pasticcerie, discoteche, negozi in genere e interni di abitazioni, in stile classico o moderno.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREVENTIVO ============ -->
+    <section class="preventivo" id="preventivo" aria-labelledby="preventivo-title">
+      <div class="wrap preventivo__grid">
+        <header class="preventivo__head" data-reveal>
+          <p class="label"><b>07</b> Preventivo</p>
+          <h2 id="preventivo-title">Raccontateci <span class="serif">il vostro progetto</span></h2>
+          <p>Pochi dati per capire che ambiente state progettando. Vi ricontattiamo per approfondire.</p>
+          <ul class="contact-list">
+            <li><span class="label">Telefono</span><a href="tel:+390422450550">+39 0422 450550</a></li>
+            <li><span class="label">E-mail</span><a href="mailto:info@arredamentimoretti.it">info@arredamentimoretti.it</a></li>
+            <li><span class="label">Laboratori e uffici</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Arredamenti+Mario+Moretti+%26+Figli+Via+Postumia+151%2FD+Paese" target="_blank" rel="noopener">Via Postumia 151/D, 31038 Paese (TV) <span aria-hidden="true">↗</span><span class="visually-hidden"> (si apre in Google Maps)</span></a></li>
+          </ul>
+        </header>
+        <form class="form" id="form-preventivo" novalidate data-reveal>
+          <div class="field"><label for="f-nome">Nome e cognome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+          <div class="field"><label for="f-locale">Azienda o locale <span class="opt">(facoltativo)</span></label><input id="f-locale" name="locale" autocomplete="organization"></div>
+          <div class="field"><label for="f-tipo">Tipo di locale</label>
+            <select id="f-tipo" name="tipo" required>
+              <option value="">Scegliete</option>
+              <option>Hotel</option><option>Bar</option><option>Ristorante</option><option>Pizzeria</option><option>Gelateria</option><option>Pasticceria</option><option>Discoteca o locale</option><option>Negozio</option><option>Abitazione</option><option>Altro</option>
+            </select></div>
+          <div class="field"><label for="f-citta">Città</label><input id="f-citta" name="citta" autocomplete="address-level2" required></div>
+          <fieldset class="field field--full"><legend>A che punto siete?</legend>
+            <div class="chips">
+              <label><input type="radio" name="fase" value="Ho un'idea" checked><span>Ho un'idea</span></label>
+              <label><input type="radio" name="fase" value="Progetto pronto"><span>Progetto pronto</span></label>
+              <label><input type="radio" name="fase" value="Cantiere avviato"><span>Cantiere avviato</span></label>
+            </div></fieldset>
+          <div class="field"><label for="f-tel">Telefono <span class="opt">(facoltativo)</span></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field field--full"><label for="f-msg">Messaggio <span class="opt">(facoltativo)</span></label><textarea id="f-msg" name="messaggio" rows="4"></textarea></div>
+          <label class="consent field--full"><input type="checkbox" name="privacy" required><span>Ho letto l'<a href="https://www.arredamentimoretti.it/informativa-privacy.html" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per ricevere il preventivo.</span></label>
+          <div class="form__foot field--full">
+            <button class="btn" type="submit">Invia la richiesta <svg class="arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            <p class="form__hint">Si aprirà la vostra e-mail con il messaggio già compilato per info@arredamentimoretti.it.</p>
+          </div>
+          <p class="form__status field--full" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="assets/img/logo-mark.svg" width="72" height="72" alt="" loading="lazy">
+        <p class="site-footer__name">Arredamenti Mario Moretti &amp; Figli S.r.l.</p>
+        <span class="brand-strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div><p class="label">Sede</p><p>Via Postumia 151/D<br>31038 Paese (TV), Italia</p></div>
+      <div><p class="label">Contatti</p><p><a href="tel:+390422450550">T +39 0422 450550</a><br>F +39 0422 450373<br><a href="mailto:info@arredamentimoretti.it">info@arredamentimoretti.it</a></p></div>
+      <div><p class="label">Dati societari</p><p>P.IVA 00194010260<br>Capitale sociale € 100.000,00 i.v.<br><a href="https://www.arredamentimoretti.it/informativa-privacy.html" target="_blank" rel="noopener">Informativa privacy</a></p></div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <p>© Arredamenti Mario Moretti &amp; Figli S.r.l. · Su misura dal 1938</p>
+      <p>Sito: Carlos Amaral</p>
+    </div>
+  </footer>
+
+  <dialog class="gallery" aria-labelledby="gallery-title">
+    <div class="gallery__bar">
+      <h2 id="gallery-title" class="gallery__title"></h2>
+      <span class="gallery__credit label"></span>
+      <span class="gallery__count label" aria-live="polite"></span>
+      <button class="gallery__close" type="button" aria-label="Chiudi la galleria"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    </div>
+    <div class="gallery__stage"><img alt=""></div>
+    <div class="gallery__nav">
+      <button class="gallery__prev" type="button" aria-label="Foto precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      <button class="gallery__next" type="button" aria-label="Foto successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    </div>
+  </dialog>
 </body>
 </html>

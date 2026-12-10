@@ -13,7 +13,6 @@ LARGURAS = (640, 1024, 1600)
 
 # nome final -> arquivo original
 FOTOS = {
-    "hero-corridoio": "images_versatilita-.jpg",
     "tradizione": "images_tradizione.jpg",
     "qualita": "images_qualita-.jpg",
     "progettazione": "images_progettazione.jpg",
@@ -24,6 +23,8 @@ FOTOS = {
     "storico-bar-2": "images_bar03.jpg",
     "storico-bar-3": "images_bar04.jpg",
     "storico-nascimben": "images_cafe-nascimben.jpg",
+    "video-pastamadre": "vimeo-603405235-32f77dd51fff33458aad4aaca701eb135dfccea4a12019c9e2db28fb63c71a89.jpg",
+    "video-vendramin": "vimeo-652797507-4ba2eee521eafee61acb36e060bd74d20881e6382e2cc2646f97cdb56c8b7b96.jpg",
 }
 GALERIAS = {
     "hotels": ["01hotels", "02hotels", "03hotels", "04bhotels"],
@@ -41,6 +42,8 @@ for nome, arquivos in GALERIAS.items():
 
 def gerar(nome: str, original: str) -> None:
     img = ImageOps.exif_transpose(Image.open(ORIGEM / original)).convert("RGB")
+    if nome.startswith("video-"):
+        img = img.crop((0, 74, img.width, 646))  # remove as faixas pretas do quadro do Vimeo
     for w in LARGURAS:
         if w > img.width and w != LARGURAS[0]:
             continue
