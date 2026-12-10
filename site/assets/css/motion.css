@@ -1,0 +1,39 @@
+@layer motion {
+  /* Entrada do hero: só com JS ativo (classe .js no <html>); sem JS tudo aparece estático. */
+  .js .hero__h1-main .line > span { transform: translateY(105%); }
+  .js .hero__h1-sub, .js .hero__lead, .js .hero__ctas, .js .hero__kicker { opacity: 0; transform: translateY(18px); }
+  .js .hero__media { clip-path: inset(0 0 0 100%); }
+  .js .hero__archive { opacity: 0; transform: translateY(40px) rotate(-2deg); }
+  .js .hero__stamp { opacity: 0; transform: scale(1.6) rotate(-14deg); }
+  .js .hero__caption { opacity: 0; }
+
+  .is-ready .hero__h1-main .line > span { transform: none; transition: transform var(--t-mask) var(--ease); }
+  .is-ready .hero__h1-main .line:nth-child(2) > span { transition-delay: 90ms; }
+  .is-ready .hero__kicker { opacity: 1; transform: none; transition: opacity 600ms var(--ease), transform 600ms var(--ease); }
+  .is-ready .hero__h1-sub { opacity: 1; transform: none; transition: opacity 800ms var(--ease) 380ms, transform 800ms var(--ease) 380ms; }
+  .is-ready .hero__lead { opacity: 1; transform: none; transition: opacity 800ms var(--ease) 500ms, transform 800ms var(--ease) 500ms; }
+  .is-ready .hero__ctas { opacity: 1; transform: none; transition: opacity 800ms var(--ease) 620ms, transform 800ms var(--ease) 620ms; }
+  .is-ready .hero__media { clip-path: inset(0 0 0 0); transition: clip-path 1400ms var(--ease-in-out) 100ms; }
+  .is-ready .hero__media img { animation: settle 2200ms var(--ease) both; }
+  .is-ready .hero__archive { opacity: 1; transform: none; transition: opacity 900ms var(--ease) 900ms, transform 1100ms var(--ease) 900ms; }
+  .is-ready .hero__stamp { opacity: 1; transform: rotate(-6deg); transition: opacity 200ms linear 1550ms, transform 420ms cubic-bezier(0.3, 1.6, 0.5, 1) 1550ms; }
+  .is-ready .hero__caption { opacity: 1; transition: opacity 800ms var(--ease) 1300ms; }
+  @keyframes settle { from { transform: scale(1.08); } to { transform: scale(1); } }
+
+  /* Revelação genérica das próximas seções */
+  .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity var(--t-reveal) var(--ease), transform var(--t-reveal) var(--ease); }
+  .js [data-reveal].is-in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+    .js .hero__h1-main .line > span, .js .hero__media, .js .hero__archive, .js .hero__stamp,
+    .js .hero__h1-sub, .js .hero__lead, .js .hero__ctas, .js .hero__kicker, .js .hero__caption, .js [data-reveal] {
+      transform: none !important; clip-path: none !important;
+    }
+    .is-ready .hero__h1-sub, .is-ready .hero__lead, .is-ready .hero__ctas, .is-ready .hero__kicker,
+    .is-ready .hero__archive, .is-ready .hero__stamp, .is-ready .hero__caption, .js [data-reveal] {
+      transition: opacity 400ms linear !important;
+    }
+    .hero__stamp { transform: rotate(-6deg) !important; }
+  }
+}

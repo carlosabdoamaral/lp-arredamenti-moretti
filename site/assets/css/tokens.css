@@ -1,0 +1,61 @@
+@layer tokens, base, components, sections, motion;
+
+@layer tokens {
+  @font-face {
+    font-family: "Archivo";
+    src: url("../fonts/Archivo.woff2") format("woff2");
+    font-weight: 400 800;
+    font-stretch: 62% 125%;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Instrument Serif";
+    src: url("../fonts/InstrumentSerif.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  :root {
+    /* cor: base escura quente + papel; vermelho do logo só em CTA e marcas */
+    --ink: #121010;
+    --ink-2: #1c1918;
+    --ink-3: #2a2624;
+    --paper: #f2eee7;
+    --paper-2: #e7e1d6;
+    --stone: #9e9683;
+    --stone-ink: #6b6457;
+    --red: #e31818;
+    --red-deep: #b80f12;
+    --amber: #faba01;
+    --orange: #f49600;
+    --line: rgb(158 150 131 / 0.3);
+
+    /* tipografia */
+    --font-sans: "Archivo", "Arial Narrow", Arial, sans-serif;
+    --font-serif: "Instrument Serif", Georgia, serif;
+    --wdth-display: 66%;
+    --wdth-label: 80%;
+    --fs-display: clamp(3rem, 1.6rem + 6.4vw, 8.6rem);
+    --fs-h2: clamp(2.2rem, 1.5rem + 3vw, 4.6rem);
+    --fs-h3: clamp(1.3rem, 1.1rem + 0.8vw, 1.8rem);
+    --fs-lead: clamp(1.08rem, 1rem + 0.35vw, 1.3rem);
+    --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+    --fs-small: 0.8125rem;
+
+    /* espaço e grade */
+    --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px;
+    --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 160px;
+    --gutter: clamp(20px, 4vw, 64px);
+    --max: 1440px;
+    --section-y: clamp(96px, 12vw, 200px);
+    --header-h: 72px;
+
+    /* movimento */
+    --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+    --t-micro: 240ms;
+    --t-reveal: 700ms;
+    --t-mask: 1100ms;
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Arredamenti Mario Moretti &amp; Figli, dal 1938">
+  <rect width="100" height="100" fill="#E31818"/>
+  <g fill="#1A171B">
+    <path fill-rule="evenodd" d="M47 5.5c24.3 0 44 9.2 44 20.5S71.3 46.5 47 46.5 3 37.3 3 26 22.7 5.5 47 5.5Zm6 9.4c-16 0-29 5-29 11.1s13 11.1 29 11.1 29-5 29-11.1-13-11.1-29-11.1Z"/>
+    <path d="M82 4h12v40.5c0 1.3-1 2.3-2.3 2.3H82Z"/>
+    <path d="M5 79.5C5 63.2 25.1 49.5 50 49.5s45 13.7 45 30V93H80V79.5c0-10.8-13.4-19.5-30-19.5S20 68.7 20 79.5V93H5Z"/>
+  </g>
+  <text x="50" y="97.2" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1A171B">1938</text>
+</svg>
