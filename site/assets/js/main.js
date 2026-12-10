@@ -20,5 +20,5 @@ if (!heroImg || heroImg.complete) requestAnimationFrame(start);
 else {
   heroImg.addEventListener("load", start, { once: true });
   heroImg.addEventListener("error", start, { once: true });
-  setTimeout(start, 1200);
+  setTimeout(start, 600);
 }

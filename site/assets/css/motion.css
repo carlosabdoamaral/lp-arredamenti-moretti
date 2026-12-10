@@ -37,3 +37,10 @@
     .hero__stamp { transform: rotate(-6deg) !important; }
   }
 }
+
+@layer motion {
+  /* no celular a foto do hero é o LCP: aparece logo, só com um leve assentamento de escala */
+  @media (max-width: 1023px) {
+    .js .hero__media { clip-path: none; }
+  }
+}
